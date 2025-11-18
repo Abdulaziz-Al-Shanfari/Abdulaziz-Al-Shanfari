@@ -63,9 +63,7 @@ This requires setting up a service like 'GitHub Readme Stats'.
 ### 🌐 Let's Connect!
 
 * **LinkedIn:** https://www.linkedin.com/in/abdulaziz-al-shanfari-05155b397/
-* **Portfolio/Website:** N/A (Add your link here!)
-* **Twitter/X:** N/A
-
+* **Email:** abdulazizalshanfari0@gmail.com
 <!--
 ⭐ All placeholders have been filled!
 -->
